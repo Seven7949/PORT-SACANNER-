@@ -1,4 +1,8 @@
 # PORT-SACANNER-
+
+> ## ⚠️ Responsible use
+> This tool is provided for **education, research, and authorized security testing only**. Use it **only** on systems, networks, and accounts you own or have explicit written permission to test. Unauthorized use may be illegal. You are responsible for complying with all applicable laws; the author assumes no liability for misuse.
+
 Features:  
 Scan single or multiple ports on a target IP/domain
 Shows open ports with optional banner grabbing
